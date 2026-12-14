@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Diego Díaz — Robotics Software &amp; Systems Engineer</title>
+  <meta
+    name="description"
+    content="Portfolio of Diego Díaz — Systems Engineer specializing in Robotics Software (ROS 2, C/C++, Python), Physics Simulation, Embedded Systems (STM32, FreeRTOS), and EGSE/HIL architectures."
+  />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- ================= NAVIGATION ================= -->
+  <header class="site-header">
+    <nav class="container nav-bar" aria-label="Primary navigation">
+      <a href="#top" class="brand">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>diego.diaz</span>
+      </a>
+
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="nav-links">
+        <li><a href="#projects" data-i18n="nav.projects">Projects</a></li>
+        <li><a href="#skills" data-i18n="nav.skills">Tech Stack</a></li>
+        <li><a href="#experience" data-i18n="nav.experience">Experience</a></li>
+        <li><a href="#education" data-i18n="nav.education">Education</a></li>
+        <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+        <!-- Replace with your exported PDF inside assets/cv/ -->
+        <li>
+          <a href="assets/cv/Diego_Diaz_CV.pdf" class="btn btn-sm btn-outline" target="_blank" rel="noopener" data-i18n="nav.cv">
+            CV (PDF)
+          </a>
+        </li>
+        <li>
+          <div class="lang-switch" role="group" aria-label="Language selector">
+            <button type="button" class="lang-btn active" data-lang="en" aria-pressed="true">EN</button>
+            <button type="button" class="lang-btn" data-lang="es" aria-pressed="false">ES</button>
+          </div>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- ================= HERO ================= -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="status-pill">
+            <span class="pulse" aria-hidden="true"></span>
+            <span data-i18n="hero.status">Open to Remote Roles &middot; Bariloche, Argentina (UTC-3)</span>
+          </div>
+
+          <h1>Diego Díaz</h1>
+          <p class="hero-subtitle" data-i18n="hero.subtitle">
+            Systems Engineer &mdash; Robotics Software, Simulation &amp; Embedded Systems
+          </p>
+
+          <p class="hero-summary" data-i18n-html="hero.summary">
+            Electromechanical Engineer and Aerospace Systems Specialist with <strong>15+ years</strong>
+            integrating mission-critical hardware and software systems at <strong>INVAP S.E.</strong>
+            Focused on robotics software engineering (<strong>ROS 2, C/C++, Python</strong>),
+            physics simulation, embedded firmware (<strong>STM32, FreeRTOS</strong>), and automated
+            hardware-in-the-loop (<strong>EGSE/HIL</strong>) architectures.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary" data-i18n="hero.ctaProjects">Explore Projects</a>
+            <!-- Put your PDF in assets/cv/Diego_Diaz_CV.pdf -->
+            <a href="assets/cv/Diego_Diaz_CV.pdf" class="btn btn-secondary" target="_blank" rel="noopener" data-i18n="hero.ctaCv">
+              Download CV (PDF)
+            </a>
+            <a href="https://github.com/diegoar235" class="btn btn-ghost" target="_blank" rel="noopener">
+              GitHub &nearr;
+            </a>
+            <!-- TODO: Replace with your real LinkedIn URL -->
+            <a href="https://linkedin.com/in/your-profile" class="btn btn-ghost" target="_blank" rel="noopener">
+              LinkedIn &nearr;
+            </a>
+          </div>
+        </div>
+
+        <aside class="hero-card" aria-label="Quick technical profile">
+          <div class="card-header-mono">profile.yaml</div>
+          <pre class="code-block"><code><span class="k">role:</span> <span class="s">"Robotics Software &amp; Systems Engineer"</span>
+<span class="k">location:</span> <span class="s">"Bariloche, AR (UTC-3)"</span>
+<span class="k">work_mode:</span> <span class="s">"Remote (US / EU / LATAM)"</span>
+<span class="k">core_stack:</span>
+  - C / C++ / Python
+  - ROS 2 / micro-ROS / MoveIt 2
+  - STM32 / FreeRTOS / ESP32
+  - Isaac Sim / PyTorch (RL)
+  - Docker / FastAPI / Linux
+<span class="k">methodology:</span>
+  - MBSE (SysML)
+  - Concurrent Engineering
+  - HIL / EGSE Verification</code></pre>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ================= PROJECTS ================= -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow" data-i18n="projects.eyebrow">01 / Portfolio</span>
+          <h2 data-i18n="projects.heading">Selected Robotics &amp; Software Projects</h2>
+          <p class="section-lead" data-i18n="projects.lead">
+            End-to-end builds combining embedded firmware, ROS 2 architectures, simulation, computer vision, and engineering software. Click any gallery image to expand.
+          </p>
+        </div>
+
+        <div class="projects-list">
+          <!-- ========== PROJECT 1 ========== -->
+          <article class="project-card">
+            <div class="project-media">
+              <!--
+                HOW TO ADD YOUR VIDEO HERE:
+                Option A — YouTube embed (recommended for 30s–3min demos):
+                <div class="media-frame">
+                  <iframe
+                    src="https://www.youtube.com/embed/YOUR_VIDEO_ID"
+                    title="6-DOF Robotic Manipulator Demo"
+                    loading="lazy"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                    allowfullscreen
+                  ></iframe>
+                </div>
+
+                Option B — Short looping MP4 clip (< 5 MB, no audio):
+                <div class="media-frame">
+                  <video autoplay loop muted playsinline poster="assets/img/ros_nxt_cover.webp">
+                    <source src="assets/video/ros_nxt_demo.mp4" type="video/mp4" />
+                  </video>
+                </div>
+              -->
+              <div class="media-frame">
+                <img
+                  src="assets/img/ros_nxt_cover.svg"
+                  alt="6-DOF Robotic Manipulator running ROS 2 and STM32"
+                  class="zoomable"
+                  loading="lazy"
+                />
+              </div>
+
+              <div class="media-thumbs">
+                <button
+                  type="button"
+                  class="thumb-btn"
+                  data-lightbox="assets/img/ros_nxt_rviz.svg"
+                  data-caption-en="MoveIt 2 &amp; URDF kinematic planning in RViz"
+                  data-caption-es="Planificación cinemática con MoveIt 2 y URDF en RViz"
+                >
+                  <img src="assets/img/ros_nxt_rviz.svg" alt="MoveIt 2 RViz view" loading="lazy" />
+                  <span>MoveIt 2 / RViz</span>
+                </button>
+                <button
+                  type="button"
+                  class="thumb-btn"
+                  data-lightbox="assets/img/ros_nxt_arch.svg"
+                  data-caption-en="ROS 2 / micro-ROS to STM32 closed-loop architecture"
+                  data-caption-es="Arquitectura en lazo cerrado ROS 2 / micro-ROS sobre STM32"
+                >
+                  <img src="assets/img/ros_nxt_arch.svg" alt="ROS 2 STM32 architecture diagram" loading="lazy" />
+                  <span data-i18n="p1.thumbArch">Architecture</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="project-body">
+              <div class="project-meta" data-i18n="p1.meta">Featured &middot; Manipulation &amp; Firmware</div>
+              <h3 data-i18n="p1.title">6-DOF Robotic Manipulator (ROS 2 / STM32)</h3>
+              <p data-i18n="p1.desc">
+                Full hardware-to-software robotic arm architecture bridging high-level motion planning in ROS 2 with deterministic closed-loop motor control on dual STM32 microcontrollers.
+              </p>
+              <ul class="project-points">
+                <li data-i18n="p1.b1">Custom C/C++ firmware on STM32 with ~100 Hz closed-loop quadrature encoder feedback and differential wrist kinematics.</li>
+                <li data-i18n="p1.b2">ROS 2 Humble &amp; micro-ROS trajectory bridge integrated with URDF modeling and MoveIt 2.</li>
+                <li data-i18n="p1.b3">Custom inverse kinematics and trajectory planning nodes implemented with Pinocchio in Python/C++.</li>
+              </ul>
+              <div class="tag-list">
+                <span>C / C++</span>
+                <span>Python</span>
+                <span>ROS 2 Humble</span>
+                <span>micro-ROS</span>
+                <span>STM32</span>
+                <span>MoveIt 2</span>
+                <span>Pinocchio</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/diegoar235/ros_nxt" class="btn btn-sm btn-primary" target="_blank" rel="noopener" data-i18n="common.viewRepo">
+                  View Repository &nearr;
+                </a>
+                <!-- Uncomment when you upload a demo video to YouTube -->
+                <!-- <a href="https://youtu.be/YOUR_VIDEO_ID" class="btn btn-sm btn-outline" target="_blank" rel="noopener" data-i18n="common.watchDemo">Watch Demo &nearr;</a> -->
+              </div>
+            </div>
+          </article>
+
+          <!-- ========== PROJECT 2 ========== -->
+          <article class="project-card">
+            <div class="project-media">
+              <div class="media-frame">
+                <img
+                  src="assets/img/segway_rl_cover.svg"
+                  alt="Self-Balancing Two-Wheeled Robot trained with Reinforcement Learning"
+                  class="zoomable"
+                  loading="lazy"
+                />
+              </div>
+              <div class="media-thumbs">
+                <button
+                  type="button"
+                  class="thumb-btn"
+                  data-lightbox="assets/img/segway_sim.svg"
+                  data-caption-en="Parallel PPO training in NVIDIA Isaac Gym / Isaac Sim"
+                  data-caption-es="Entrenamiento paralelo PPO en NVIDIA Isaac Gym / Isaac Sim"
+                >
+                  <img src="assets/img/segway_sim.svg" alt="Isaac Gym simulation" loading="lazy" />
+                  <span>Isaac Sim</span>
+                </button>
+                <button
+                  type="button"
+                  class="thumb-btn"
+                  data-lightbox="assets/img/segway_hw.svg"
+                  data-caption-en="STM32G4 + MPU-6050 IMU + ESP32 embedded hardware"
+                  data-caption-es="Hardware embebido con STM32G4, IMU MPU-6050 y ESP32"
+                >
+                  <img src="assets/img/segway_hw.svg" alt="STM32G4 robot hardware" loading="lazy" />
+                  <span>Hardware</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="project-body">
+              <div class="project-meta" data-i18n="p2.meta">Sim-to-Real &middot; Reinforcement Learning</div>
+              <h3 data-i18n="p2.title">Self-Balancing Two-Wheeled Robot (RL &amp; FreeRTOS)</h3>
+              <p data-i18n="p2.desc">
+                Sim-to-real control pipeline combining GPU-accelerated reinforcement learning training in NVIDIA Isaac with real-time embedded execution on a microcontroller.
+              </p>
+              <ul class="project-points">
+                <li data-i18n="p2.b1">Trained Proximal Policy Optimization (PPO) policies in PyTorch using NVIDIA Isaac Gym / Isaac Sim with domain randomization.</li>
+                <li data-i18n="p2.b2">Implemented real-time embedded control loop on STM32G4 running FreeRTOS with MPU-6050 IMU and wheel quadrature encoders.</li>
+                <li data-i18n="p2.b3">Added ESP32 wireless telemetry and teleoperation bridge for live tuning and evaluation.</li>
+              </ul>
+              <div class="tag-list">
+                <span>PyTorch</span>
+                <span>NVIDIA Isaac Sim</span>
+                <span>PPO / RL</span>
+                <span>STM32G4</span>
+                <span>FreeRTOS</span>
+                <span>ESP32</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/diegoar235" class="btn btn-sm btn-outline" target="_blank" rel="noopener" data-i18n="common.githubProfile">
+                  GitHub Profile &nearr;
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- ========== PROJECT 3 ========== -->
+          <article class="project-card">
+            <div class="project-media">
+              <div class="media-frame">
+                <img
+                  src="assets/img/vision_arm_cover.svg"
+                  alt="Remote Industrial Arm Control and 3D Computer Vision Pipeline"
+                  class="zoomable"
+                  loading="lazy"
+                />
+              </div>
+              <div class="media-thumbs">
+                <button
+                  type="button"
+                  class="thumb-btn"
+                  data-lightbox="assets/img/vision_detect.svg"
+                  data-caption-en="Object detection and 6D pose estimation using OpenCV, ArUco, and YOLOv8"
+                  data-caption-es="Detección de objetos y estimación de pose 6D con OpenCV, ArUco y YOLOv8"
+                >
+                  <img src="assets/img/vision_detect.svg" alt="Computer vision overlay" loading="lazy" />
+                  <span data-i18n="p3.thumbVision">Vision Pipeline</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="project-body">
+              <div class="project-meta" data-i18n="p3.meta">Perception &middot; Teleoperation</div>
+              <h3 data-i18n="p3.title">Remote Industrial Arm Control &amp; 3D Vision Pipeline</h3>
+              <p data-i18n="p3.desc">
+                Networked teleoperation and perception proof-of-concept for controlling an industrial 6-axis manipulator remotely using ROS 2 and camera-based pose estimation.
+              </p>
+              <ul class="project-points">
+                <li data-i18n="p3.b1">Prototyped remote control of a 6-axis Dobot CR5 arm and gripper via Raspberry Pi, TCP/IP socket API, and ROS 2 over VPN.</li>
+                <li data-i18n="p3.b2">Built object detection and pose estimation pipelines combining OpenCV, ArUco fiducial markers, and YOLOv8.</li>
+                <li data-i18n="p3.b3">Generated hybrid synthetic and real image datasets to validate detection robustness under varying lighting.</li>
+              </ul>
+              <div class="tag-list">
+                <span>ROS 2</span>
+                <span>OpenCV</span>
+                <span>YOLOv8</span>
+                <span>ArUco</span>
+                <span>TCP/IP</span>
+                <span>Raspberry Pi</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- ========== PROJECT 4 ========== -->
+          <article class="project-card">
+            <div class="project-media">
+              <div class="media-frame">
+                <img
+                  src="assets/img/egse_tool_cover.svg"
+                  alt="Containerized EGSE Topology and Harness Inspector Web Application"
+                  class="zoomable"
+                  loading="lazy"
+                />
+              </div>
+            </div>
+
+            <div class="project-body">
+              <div class="project-meta" data-i18n="p4.meta">Systems Engineering Software &middot; Tooling</div>
+              <h3 data-i18n="p4.title">Hardware Topology &amp; Cable-Harness Inspector (EGSE)</h3>
+              <p data-i18n="p4.desc">
+                Containerized engineering web application designed to visualize and audit complex test bench architectures, instrumentation racks, and harness connectivity.
+              </p>
+              <ul class="project-points">
+                <li data-i18n="p4.b1">Interactive graph interface built with React Flow and a Python FastAPI backend deployed via Docker Compose.</li>
+                <li data-i18n="p4.b2">Models PXI/PCI chassis slots, panel connectors, and wire harnesses aligned with MBSE / SysML documentation.</li>
+                <li data-i18n="p4.b3">Automated BOM consolidation and component lookup workflows using Python (pandas, openpyxl).</li>
+              </ul>
+              <div class="tag-list">
+                <span>Python</span>
+                <span>FastAPI</span>
+                <span>React Flow</span>
+                <span>Docker</span>
+                <span>MBSE / SysML</span>
+                <span>pandas</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= TECHNICAL STACK ================= -->
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow" data-i18n="skills.eyebrow">02 / Capabilities</span>
+          <h2 data-i18n="skills.heading">Technical Stack</h2>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-card">
+            <h3 data-i18n="skills.lang">Languages</h3>
+            <div class="tag-list">
+              <span>C</span>
+              <span>C++</span>
+              <span>Python</span>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <h3 data-i18n="skills.robotics">Robotics &amp; Simulation</h3>
+            <div class="tag-list">
+              <span>ROS 2 (Humble)</span>
+              <span>micro-ROS</span>
+              <span>MoveIt 2</span>
+              <span>Pinocchio</span>
+              <span>URDF</span>
+              <span>PID Control</span>
+              <span>NVIDIA Isaac Sim / Gym</span>
+              <span>PyTorch (RL / PPO)</span>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <h3 data-i18n="skills.embedded">Embedded &amp; Protocols</h3>
+            <div class="tag-list">
+              <span>STM32 (F4 / G4)</span>
+              <span>ESP32</span>
+              <span>FreeRTOS</span>
+              <span>Quadrature Encoders</span>
+              <span>IMUs (MPU-6050 / BNO055)</span>
+              <span>I2C</span>
+              <span>USB / Serial</span>
+              <span>TCP/IP</span>
+              <span>MQTT</span>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <h3 data-i18n="skills.vision">Computer Vision</h3>
+            <div class="tag-list">
+              <span>OpenCV</span>
+              <span>YOLOv8</span>
+              <span>ArUco Markers</span>
+              <span>Camera Calibration</span>
+              <span>6D Pose Estimation</span>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <h3 data-i18n="skills.software">Software &amp; Systems Engineering</h3>
+            <div class="tag-list">
+              <span>Linux (Debian)</span>
+              <span>Git</span>
+              <span>Docker / Compose</span>
+              <span>FastAPI</span>
+              <span>React</span>
+              <span>pandas</span>
+              <span>MBSE (SysML)</span>
+              <span>Concurrent Engineering</span>
+              <span>SolidWorks</span>
+              <span>Thermal Desktop</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= EXPERIENCE ================= -->
+    <section id="experience" class="section">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow" data-i18n="exp.eyebrow">03 / Background</span>
+          <h2 data-i18n="exp.heading">Professional Experience</h2>
+          <p class="section-lead" data-i18n="exp.lead">
+            15+ years delivering complex hardware-software systems in aerospace, test engineering, and university teaching.
+          </p>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item">
+            <div class="timeline-date" data-i18n="exp.e1.date">2026 &ndash; Present</div>
+            <div class="timeline-content">
+              <h3 data-i18n="exp.e1.role">Lead Engineer, Hardware &amp; Software for EGSE</h3>
+              <div class="timeline-org">INVAP S.E.</div>
+              <ul>
+                <li data-i18n="exp.e1.b1">Lead architecture, design, and manufacturing of hardware and software for satellite Electrical Ground Support Equipment (EGSE) and HIL test benches.</li>
+                <li data-i18n="exp.e1.b2">Applied MBSE (SysML) methodologies and built containerized internal engineering tools (Python, FastAPI, React Flow, Docker) to model PXI/PCI subracks, slots, connectors, and harnesses.</li>
+                <li data-i18n="exp.e1.b3">Automated engineering spreadsheets, BOM consolidations, and component database lookups in Python.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <!-- TODO: Update start year in index.html & script.js -->
+            <div class="timeline-date" data-i18n="exp.e2.date">Present</div>
+            <div class="timeline-content">
+              <h3 data-i18n="exp.e2.role">Teaching Assistant (JTP), Programming I (C) &amp; Robotics Club</h3>
+              <div class="timeline-org">Universidad Nacional de Río Negro (UNRN) &amp; Fundación INVAP</div>
+              <ul>
+                <li data-i18n="exp.e2.b1">Teach undergraduate C programming labs, develop lab exercises and exams, and evaluate algorithms, memory management, pointers, and data structures.</li>
+                <li data-i18n="exp.e2.b2">Co-organizer and instructor for the Bariloche Robotics Club and Applied Robotics Workshop.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-date">2021 &ndash; 2026</div>
+            <div class="timeline-content">
+              <h3 data-i18n="exp.e3.role">Avionics Systems Engineer &amp; AIT Manager (Space Division)</h3>
+              <div class="timeline-org">INVAP S.E.</div>
+              <ul>
+                <li data-i18n="exp.e3.b1">Owned the engineering (SG1) and qualification (EQM) models of in-house avionics units, coordinating mechanical, electronics, and embedded software interfaces in a Concurrent Engineering environment.</li>
+                <li data-i18n="exp.e3.b2">Served as AIT Manager for a geostationary New Space satellite mission, leading functional test campaigns, subsystem integration, and requirements traceability.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-date">2009 &ndash; 2021</div>
+            <div class="timeline-content">
+              <h3 data-i18n="exp.e4.role">Systems Engineering, Process Coordination &amp; Thermal Control</h3>
+              <div class="timeline-org">INVAP S.E.</div>
+              <ul>
+                <li data-i18n="exp.e4.b1">Coordinated non-conventional HVAC engineering for nuclear reactor and nuclear medicine facilities (Process Division, 2019&ndash;2021).</li>
+                <li data-i18n="exp.e4.b2">Progressed from Thermal Analyst to Thermal Hardware AIT Manager and System-Level Space AIT Manager across GEO/LEO satellite programs (2009&ndash;2019).</li>
+                <li data-i18n="exp.e4.b3">Built physics-based thermal models and simulations in Thermal Desktop to drive spacecraft thermal design and led the qualification of thermal integration processes.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= EDUCATION ================= -->
+    <section id="education" class="section section-alt">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow" data-i18n="edu.eyebrow">04 / Credentials</span>
+          <h2 data-i18n="edu.heading">Education &amp; Languages</h2>
+        </div>
+
+        <div class="edu-grid">
+          <div class="edu-card">
+            <span class="edu-year">2025</span>
+            <h3 data-i18n="edu.d1.title">Specialization in Aerospace Industry and Systems</h3>
+            <p data-i18n="edu.d1.inst">School of Engineering, University of Buenos Aires (FIUBA)</p>
+          </div>
+
+          <div class="edu-card">
+            <span class="edu-year">2022</span>
+            <h3>UNISPACE Nanosatellite Assembly &amp; Training (UNNATI)</h3>
+            <p>Indian Space Research Organisation (ISRO), India</p>
+          </div>
+
+          <div class="edu-card">
+            <span class="edu-year">2009</span>
+            <h3 data-i18n="edu.d3.title">Electromechanical Engineer</h3>
+            <p data-i18n="edu.d3.inst">National University of La Pampa (UNLPam)</p>
+          </div>
+        </div>
+
+        <div class="languages-bar">
+          <strong data-i18n="edu.langLabel">Languages:</strong>
+          <span data-i18n="edu.langEs">Spanish (Native)</span>
+          <span class="sep">&middot;</span>
+          <!-- TODO: Update with your exact English level in index.html & script.js -->
+          <span data-i18n="edu.langEn">English (Technical / Professional Working Proficiency)</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section id="contact" class="section">
+      <div class="container contact-box">
+        <div>
+          <span class="eyebrow" data-i18n="contact.eyebrow">05 / Get in Touch</span>
+          <h2 data-i18n="contact.heading">Let&rsquo;s build something reliable.</h2>
+          <p class="section-lead" data-i18n="contact.lead">
+            Available for remote robotics software, simulation, HIL/test automation, and embedded systems engineering roles.
+          </p>
+        </div>
+        <div class="contact-links">
+          <a href="mailto:diaz.diego.brc@gmail.com" class="btn btn-primary">
+            diaz.diego.brc@gmail.com
+          </a>
+          <a href="https://github.com/diegoar235" class="btn btn-secondary" target="_blank" rel="noopener">
+            github.com/diegoar235
+          </a>
+          <!-- TODO: Replace with your real LinkedIn URL -->
+          <a href="https://linkedin.com/in/your-profile" class="btn btn-outline" target="_blank" rel="noopener" data-i18n="contact.linkedin">
+            LinkedIn Profile
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; <span id="year">2026</span> Diego Díaz &middot; San Carlos de Bariloche, Argentina (UTC-3)</span>
+      <span data-i18n="footer.hosted">Hosted on GitHub Pages</span>
+    </div>
+  </footer>
+
+  <!-- ================= IMAGE LIGHTBOX MODAL ================= -->
+  <div id="lightbox" class="lightbox" aria-hidden="true" role="dialog" aria-label="Image preview">
+    <button type="button" class="lightbox-close" aria-label="Close preview">&times;</button>
+    <figure class="lightbox-figure">
+      <img id="lightbox-img" src="" alt="" />
+      <figcaption id="lightbox-caption"></figcaption>
+    </figure>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
